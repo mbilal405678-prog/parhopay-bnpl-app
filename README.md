@@ -13,7 +13,7 @@ Not a real lender and not financial advice. All data is simulated.
 | Shanoor Zaman | FA23-BAF-100 |
 
 ## Live app
-LIVE_LINK_PENDING
+https://parhopay.streamlit.app
 
 ## The idea
 ParhoPay is a **Buy Now Pay Later (BNPL)** platform for Pakistani university students.
